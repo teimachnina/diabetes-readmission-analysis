@@ -1,0 +1,14 @@
+# Données de santé et fichiers de travail locaux
+data/
+diabetic_data.csv
+*.csv
+
+# Brouillons locaux conservés hors du dépôt publié
+Untitled*.ipynb
+
+# Environnements et fichiers temporaires
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
